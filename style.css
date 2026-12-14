@@ -1,0 +1,150 @@
+/* Journal-like single-column style for build_html.py output */
+:root {
+  --text: #111;
+  --muted: #555;
+  --rule: #222;
+  --link: #0b4f9c;
+  --page: 860px;
+}
+
+html { background: #f3f3f1; }
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Times New Roman", Times, "Nimbus Roman", serif;
+  font-size: 17px;
+  line-height: 1.55;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.journal-header, main.article, .journal-footer {
+  max-width: var(--page);
+  margin: 0 auto;
+  background: #fff;
+  box-sizing: border-box;
+  padding-left: 56px;
+  padding-right: 56px;
+}
+
+/* ---------- journal header ---------- */
+.journal-header { padding-top: 28px; }
+.jh-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 16px;
+  padding-bottom: 6px;
+  border-bottom: 0.6px solid var(--rule);
+}
+.jh-left { justify-self: start; }
+.jh-right { justify-self: end; }
+.jh-center { font-size: 15px; letter-spacing: 0.02em; white-space: nowrap; }
+.logo { height: 40px; width: auto; display: block; }
+.jh-sub {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding-top: 4px;
+}
+.article-type { font-size: 13px; letter-spacing: 0.03em; }
+
+/* ---------- front matter ---------- */
+main.article { padding-top: 18px; padding-bottom: 40px; }
+.front-matter h1.title {
+  font-size: 1.45em;
+  line-height: 1.3;
+  font-weight: bold;
+  margin: 18px 0 22px;
+}
+.authors { font-weight: bold; margin: 0 0 14px; }
+.authors strong { font-weight: bold; }
+.affiliations {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px;
+  font-size: 0.88em;
+  font-style: italic;
+  line-height: 1.45;
+}
+.corresponding { font-weight: bold; margin: 0 0 6px; }
+.dates { font-size: 0.82em; font-style: italic; margin: 0 0 18px; }
+.abstract p { text-align: justify; margin: 0 0 10px; }
+.keywords { margin: 0 0 26px; }
+.front-matter { border-bottom: 0.6px solid var(--rule); padding-bottom: 6px; margin-bottom: 18px; }
+
+/* ---------- body (single column) ---------- */
+.body-text { column-count: 1; }
+.body-text h2, .body-text h3, .body-text h4 { font-size: 1em; font-weight: bold; margin: 1.4em 0 0.5em; }
+.body-text h3 { font-style: italic; font-weight: bold; }
+.body-text p { text-align: justify; text-indent: 1.5em; margin: 0 0 0.45em; }
+.body-text h2 + p, .body-text h3 + p, .body-text h4 + p,
+.body-text .equation + p, .body-text figure + p, .body-text table + p { text-indent: 0; }
+.body-text ul, .body-text ol:not(.references) { margin: 0.4em 0 0.8em; padding-left: 1.6em; }
+.body-text li { margin-bottom: 0.35em; text-align: justify; }
+
+/* display equations */
+.equation { margin: 0.7em 0; overflow-x: auto; overflow-y: hidden; }
+mjx-container[display="true"] { margin: 0.5em 0 !important; }
+
+/* ---------- figures (auto "Figure N") ---------- */
+.body-text { counter-reset: figure table; }
+figure { margin: 1.4em 0; text-align: center; counter-increment: figure; break-inside: avoid; }
+figure .panels { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 2%; }
+figure.single img { width: 72%; max-width: 100%; height: auto; }
+figure.multi img { width: 48%; height: auto; }
+figcaption { text-align: justify; font-size: 0.92em; margin-top: 0.5em; }
+figcaption::before { content: "Figure " counter(figure) " "; font-weight: bold; }
+
+/* ---------- tables: booktabs style, auto "Table N" ---------- */
+table {
+  counter-increment: table;
+  border-collapse: collapse;
+  margin: 1.4em auto;
+  font-size: 0.92em;
+  border-top: 1.6px solid var(--rule);
+  border-bottom: 1.6px solid var(--rule);
+}
+table caption {
+  caption-side: top;
+  text-align: left;
+  padding-bottom: 0.5em;
+}
+table caption::before { content: "Table " counter(table) " "; font-weight: bold; }
+table caption p { display: inline; margin: 0; text-indent: 0; }
+th, td { padding: 4px 12px; text-align: center; vertical-align: middle; border: 0; }
+thead tr:last-child th, thead tr:last-child td { border-bottom: 0.8px solid var(--rule); }
+thead tr:first-child th[colspan] { border-bottom: 0.5px solid var(--rule); }
+th { font-weight: normal; }
+.table-wrap { overflow-x: auto; }
+
+/* ---------- references ---------- */
+ol.references { list-style: none; padding: 0; margin: 0.6em 0 0; font-size: 0.9em; }
+ol.references li { display: flex; gap: 0.6em; margin-bottom: 0.4em; text-align: left; }
+ol.references .ref-num { flex: 0 0 2.6em; }
+ol.references .ref-text { flex: 1; overflow-wrap: anywhere; }
+ol.references li:target { background: #fff6cc; }
+
+.journal-footer {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+  padding-top: 10px;
+  padding-bottom: 28px;
+  border-top: 0.6px solid var(--rule);
+}
+
+@media (max-width: 700px) {
+  .journal-header, main.article, .journal-footer { padding-left: 18px; padding-right: 18px; }
+  .jh-center { white-space: normal; font-size: 12px; text-align: center; }
+  .logo { height: 30px; }
+  figure.single img, figure.multi img { width: 100%; }
+}
+@media print {
+  html { background: #fff; }
+  .journal-header, main.article, .journal-footer { max-width: none; }
+}
+
+/* paragraphs inside list items are not indented */
+.body-text li p { text-indent: 0; margin: 0; }
+table { min-width: 70%; }

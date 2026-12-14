@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing κ-deformed Schwarzschild spacetime through particle dynamics and quasi-periodic oscillations in microquasars</title>
+<link rel="stylesheet" href="style.css">
+<script>window.MathJax = {"tex": {"inlineMath": [["\\(", "\\)"]], "displayMath": [["\\[", "\\]"]], "tags": "ams", "macros": {"R": "\\ensuremath{\\mathbb{R}}", "de": "\\mathrm{d}", "cH": "\\ensuremath{\\mathcal{H}}", "cL": "\\mathcal{L}", "e": "\\mathrm{e}", "overom": "\\overline{\\omega}", "Dot": ["\\dot{#1}", 1], "Ddot": ["\\ddot{#1}", 1]}, "processEnvironments": true}, "options": {"skipHtmlTags": ["script", "noscript", "style", "textarea", "pre", "code"]}, "chtml": {"scale": 1.0}};</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
+</head>
+<body>
+<header class="journal-header">
+  <div class="jh-row">
+    <div class="jh-left"><img class="logo" src="TiS_logo.png" alt="Journal logo"></div>
+    <div class="jh-center">TRENDS IN SCIENCES 2026; 23(12): 16184</div>
+    <div class="jh-right"><img class="logo" src="Sprint.png" alt="Publisher logo"></div>
+  </div>
+  <div class="jh-sub">
+    <span class="doi"><a href="https://doi.org/10.48048/tis.2026.16184">https://doi.org/10.48048/tis.2026.16184</a></span>
+    <span class="article-type">RESEARCH ARTICLE</span>
+  </div>
+</header>
+<main class="article">
+<section class="front-matter">
+  <h1 class="title">Testing <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime through particle dynamics and quasi-periodic oscillations in microquasars</h1>
+  <p class="authors"><strong>Husanboy Hoshimov<sup>1</sup>, Abdujalil Gulomov<sup>2,3</sup>, Farruh Atamurotov<sup>4,5,*</sup>, Ahmadjon Abdujabbarov<sup>6,7</sup>, Karamat Mirtadjieva<sup>8</sup> and Jakhongir Ganiev<sup>9</sup></strong></p>
+  <ol class="affiliations">
+<li><sup>1</sup>Fergana State University, Murabbiylar St 19, Fergana 150100, Uzbekistan</li>
+<li><sup>2</sup>Tashkent State Technical University, Tashkent 100095, Uzbekistan</li>
+<li><sup>3</sup>Institute of Fundamental and Applied Research, National Research University TIIAME, Kori Niyoziy 39, Tashkent 100000, Uzbekistan</li>
+<li><sup>4</sup>Kimyo International University in Tashkent, Shota Rustaveli str. 156, Tashkent 100121, Uzbekistan</li>
+<li><sup>5</sup>Research Center of Astrophysics and Cosmology, Khazar University, 41 Mehseti Street, Baku AZ1096, Azerbaijan</li>
+<li><sup>6</sup>School of Physics, Harbin Institute of Technology, Harbin 150001, People’s Republic of China</li>
+<li><sup>7</sup>University of Tashkent for Applied Sciences, Str. Gavhar 1, Tashkent 100149, Uzbekistan</li>
+<li><sup>8</sup>Ulugh Beg Astronomical Institute of the Uzbek Academy of Sciences, 100052, Tashkent, Astronomical 33, Uzbekistan</li>
+<li><sup>9</sup>National University of Uzbekistan, 100174, Tashkent, University 4, Uzbekistan</li>
+  </ol>
+  <p class="corresponding"><strong>(<span class="math inline">\(^\ast\)</span> Corresponding author’s e-mail: <a href="mailto:atamurotov@yahoo.com">atamurotov@yahoo.com</a>)</strong></p>
+  <p class="dates"><em>Received: 13 November 2026</em>, <em>Accepted: 7 December 2026</em>, <em>Published: 14 December 2026</em></p>
+  <div class="abstract"><p><strong>Abstract</strong> We study the motion of neutral test particles around a black hole described by the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime and use high-frequency quasi-periodic oscillations (QPOs) to constrain the dimensionless deformation parameter <span class="math inline">\(\alpha=a/M\)</span>. Increasing <span class="math inline">\(\alpha\)</span> shifts both the innermost stable circular orbit and the photon sphere inward and increases the radiative efficiency of a thin accretion disk. We derive the orbital and radial epicyclic frequencies and, within the relativistic precession model, compute the frequencies of twin-peak QPOs; at fixed radius, both the upper and lower frequencies decrease as <span class="math inline">\(\alpha\)</span> increases. Using a Markov chain Monte Carlo analysis of the QPO data for the microquasars GRO J1655–40, XTE J1550–564, and GRS 1915+105, we obtain <span class="math inline">\(\alpha=2.09^{+0.49}_{-0.49}\)</span>, <span class="math inline">\(2.24^{+0.49}_{-0.49}\)</span>, and <span class="math inline">\(1.59^{+0.49}_{-0.49}\)</span>, respectively. These constraints apply to the adopted nonrotating geometry and QPO model and depend on the assumed priors.</p></div>
+  <p class="keywords"><strong>Keywords:</strong> <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime, Test-particle dynamics, Innermost stable circular orbit, Quasi-periodic oscillations, Bayesian inference</p>
+</section>
+<div class="body-text">
+<h2 id="sec-1">Introduction</h2>
+<p>General relativity (GR) provides the standard framework for describing gravitational interactions and the dynamics of compact objects, and its predictions have been tested with high precision from solar-system scales to binary pulsars [<a href="#ref-Will2014">1</a>]. Nevertheless, the singularity theorems show that gravitational collapse can lead to geodesic incompleteness [<a href="#ref-1965PhRvL..14...57P">2</a>, <a href="#ref-1970RSPSA.314..529H">3</a>], and a consistent quantum description of gravity is still lacking. These limitations motivate extensions of classical spacetime geometry, whose observable effects are expected to be most pronounced in the strong-field region near black holes [<a href="#ref-Berti2015">4</a>, <a href="#ref-Bambi:2015kza">5</a>].</p>
+<p>Noncommutative geometry offers a framework for investigating departures from the classical notion of spacetime. In the <span class="math inline">\(\kappa\)</span>-deformed formulation, noncommuting spacetime coordinates are associated with a deformation of relativistic symmetries described by the <span class="math inline">\(\kappa\)</span>-Poincaré algebra [<a href="#ref-1994PhLB..334..348M">6</a>, <a href="#ref-2002IJMPD..11...35A">7</a>]. Extending this construction to curved backgrounds leads to effective black-hole geometries  [<a href="#ref-2026PhLB..88040724N">8</a>], in which orbital observables depend on the deformation scale. Such geometries provide phenomenological settings for testing specific realizations of noncommutativity, with predictions that depend on the adopted metric and particle dynamics. The <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild geometry considered here allows this dependence to be studied in a static, spherically symmetric setting. We adopt the asymptotically flat, leading-order effective metric and assume that neutral test particles follow its geodesics.</p>
+<p>The motion of test particles connects the spacetime geometry to the characteristic scales and frequencies of accretion, and, together with photon motion and black-hole shadows, it has been used to probe several extensions of GR [<a href="#ref-2013PhRvD..88f4004A">9</a>–<a href="#ref-2018PhRvD..97l4005T">11</a>]. For massive particles on nearly circular geodesics, the effective potential determines the existence and stability of circular orbits, while small perturbations about these orbits define the radial and vertical epicyclic frequencies. The innermost stable circular orbit (ISCO) marks the onset of radial instability and sets the inner edge of a geometrically thin accretion disk [<a href="#ref-Novikov1973">12</a>, <a href="#ref-Page1974">13</a>].</p>
+<p>Quasi-periodic oscillations (QPOs), observed as peaks in the Fourier power spectra of X-ray light curves, provide a timing diagnostic of the inner accretion flow [<a href="#ref-Remillard2006">14</a>]. In black-hole X-ray binaries they are grouped into low-frequency QPOs, with centroids between roughly <span class="math inline">\(0.1\)</span> and <span class="math inline">\(30\)</span> Hz, and high-frequency QPOs reaching several hundred hertz [<a href="#ref-Casella2005">15</a>, <a href="#ref-Belloni2012">16</a>]; the latter occur on timescales comparable to those of orbital motion close to the black hole [<a href="#ref-Ingram2021MNRAS">17</a>, <a href="#ref-HHHHH">18</a>]. In a few sources, high-frequency QPOs have been reported in pairs with frequencies close to a 3:2 ratio [<a href="#ref-Remillard2006">14</a>], although such detections are rare [<a href="#ref-Belloni2012">16</a>]. Translating QPO frequencies into constraints on spacetime geometry, however, requires a physical identification of the oscillations, so the inference depends on the assumed QPO model.</p>
+<p>The occurrence of commensurate frequencies also motivates resonance interpretations of high-frequency QPOs. In particular, Abramowicz and Klu<span>ź</span>niak related the 300 and 450 Hz signals in GRO J1655–40 to a possible resonance involving orbital and epicyclic motion, illustrating how the inferred black-hole spin depends on the adopted frequency identification [<a href="#ref-IntroAbramowiczKluzniak2001">19</a>]. Consequently, a frequency ratio close to 3:2 does not by itself select a unique oscillation mechanism. Here, the RPM is adopted as a specific phenomenological prescription; its parameter constraints should therefore be distinguished from those obtained under resonance or fluid-mode identifications.</p>
+<p>The relativistic precession model (RPM) provides such an identification by relating QPOs to the fundamental frequencies of nearly circular particle motion [<a href="#ref-Stella1998">20</a>–<a href="#ref-Motta2014MN">22</a>]. In its high-frequency branch, the upper and lower QPO frequencies are identified with <span class="math inline">\(\nu_{\mathrm{U}}=\nu_{\phi}\)</span> and <span class="math inline">\(\nu_{\mathrm{L}}=\nu_{\phi}-\nu_r\)</span>, evaluated at a common orbital radius, where <span class="math inline">\(\nu_{\phi}\)</span> is the azimuthal orbital frequency and <span class="math inline">\(\nu_r\)</span> is the radial epicyclic frequency, both measured by a distant observer. Because these frequencies follow from geodesic motion alone, each observed pair, combined with an independent estimate of the black-hole mass, constrains the emission radius and the metric functions; orbital and epicyclic frequencies also enter other QPO models, such as multi-resonance orbital models [<a href="#ref-Stuchlik2013AA">23</a>] and discoseismic models [<a href="#ref-Ortega-Rodriguez2020MNRAS">24</a>]. In a static, spherically symmetric spacetime, <span class="math inline">\(\nu_{\theta}=\nu_{\phi}\)</span> and the nodal precession frequency vanishes, so only the high-frequency pair is relevant here, and the results are conditional on the nonrotating approximation.</p>
+<p>A further distinction is required between geodesic frequencies and the frequencies of an extended accretion flow. For slightly non-slender, constant-specific-angular-momentum fluid tori in Kerr spacetime, pressure corrections lower the axisymmetric radial and vertical epicyclic-mode frequencies relative to the corresponding test-particle values [<a href="#ref-IntroStraubSramkova2009">25</a>]. This result does not supply a correction formula for the present deformed geometry, but it demonstrates that fluid effects can alter the timing observables used in geodesic models. Our calculation isolates the effect of the metric on neutral test-particle motion; it does not model the excitation, damping, or radiative modulation responsible for the observed QPO peaks.</p>
+<p>The sensitivity of the epicyclic frequencies to the geometry at small radii has made QPO data a common tool for constraining modified gravity models [<a href="#ref-Glampedakis2019">26</a>, <a href="#ref-Franciolini2022">27</a>]. Related studies have used QPO observations to constrain deformation parameters in generalized black-hole backgrounds [<a href="#ref-Rayimbaev2021PhRvD">28</a>–<a href="#ref-2025JHEAp..45..306H">31</a>], including magnetically charged, noncommutative, conformal, and dark-matter-surrounded geometries [<a href="#ref-Davlataliev:2024smq">32</a>–<a href="#ref-Murodov:2026hki">40</a>]. Because the QPO frequencies depend simultaneously on the black-hole mass, the emission radius, and the deformation, these parameters must be inferred jointly; we therefore use Bayesian inference with Markov chain Monte Carlo (MCMC) sampling [<a href="#ref-Foreman2013">41</a>, <a href="#ref-Sharma2017">42</a>]. The interpretation of such constraints also requires attention to parameter degeneracies. Studies of quasi-Kerr geometries have shown that epicyclic frequencies respond to changes in the quadrupole moment and that independent mass or spin information can be necessary to test the geometry, depending on the QPO identification [<a href="#ref-IntroJohannsenPsaltis2011">43</a>]. In the present model, a single high-frequency pair supplies two measured frequencies for the three parameters <span class="math inline">\(M\)</span>, <span class="math inline">\(\alpha\)</span>, and <span class="math inline">\(r/M\)</span>; the pair alone therefore does not generally determine all three uniquely. External information, physical domain restrictions, and prior assumptions influence the resulting posterior constraints. Moreover, fixing the spin to zero excludes a physical source of frequency shifts, so a nonzero fitted deformation cannot by itself establish evidence for noncommutative spacetime. The analysis is instead a conditional test of the specified effective metric within the adopted timing prescription In this work, we analyze neutral test-particle geodesics in the effective <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild metric and apply the RPM to the high-frequency QPOs of GRO J1655–40, XTE J1550–564, and GRS 1915+105. We derive the effective potential, the conditions for circular-orbit stability, and the orbital and epicyclic frequencies, and then use MCMC sampling to constrain the deformation parameter together with the black-hole mass and the emission radius. This allows us to determine which departures from the Schwarzschild predictions remain compatible with current QPO measurements.</p>
+<p>The paper is organized as follows. Section <a href="#sec-2">2</a> introduces the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild geometry and develops the analysis of the effective potential, circular-orbit stability, and fundamental frequencies. Section <a href="#sec-3">3</a> presents the RPM identification of the high-frequency QPO pair. Section <a href="#sec-4">4</a> describes the observational inputs and Bayesian analysis and reports the inferred parameter constraints. Section <a href="#sec-5">5</a> summarizes the results and discusses their implications and limitations.</p>
+<h2 id="sec-2">Particle dynamics in <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime</h2>
+<p>We consider the static, spherically symmetric <span class="math inline">\(\kappa\)</span>-deformed black-hole geometry discussed in by Rajagopal [<a href="#ref-2026arXiv260822791R">44</a>]. In this effective description, noncommutative corrections enter through a modified energy–momentum tensor, while the gravitational field equations retain the Einstein form,</p>
+<div class="equation">\begin{equation}
+    G^\mu{}_\nu+\Lambda\delta^\mu{}_\nu
+=8\pi T^{(\kappa)\mu}{}_\nu.
+\end{equation}</div>
+<p>Throughout this work, we use geometrized units <span class="math inline">\(G=c=1\)</span> and the metric signature <span class="math inline">\((-,+,+,+)\)</span>.</p>
+<p>The line element is expressed as</p>
+<div class="equation">\begin{equation}
+  ds^2=-f(r)\,dt^2+\frac{dr^2}{f(r)}
++r^2\left(d\theta^2+\sin^2\theta\,d\phi^2\right),  
+\end{equation}</div>
+<p>where the metric function of the Schwarzschild–AdS configuration is [<a href="#ref-2026PhLB..88040724N">8</a>, <a href="#ref-2026arXiv260822791R">44</a>]</p>
+<div class="equation">\begin{equation}
+    f(r)=1-\frac{2M}{r}
++\frac{aM^2}{2\pi r^3}
+-\frac{\Lambda r^2}{3}.
+\end{equation}</div>
+<p>Here, <span class="math inline">\(M&gt;0\)</span> is the mass parameter, <span class="math inline">\(r\)</span> is the areal radius, and <span class="math inline">\(a\)</span> controls the leading <span class="math inline">\(\kappa\)</span>-deformation correction. Dimensional consistency requires <span class="math inline">\(a\)</span> to have dimensions of length. We restrict attention to <span class="math inline">\(a\geq0\)</span>, consistent with its interpretation as a noncommutative length scale.</p>
+<p>For the asymptotically flat configurations investigated here, we set <span class="math inline">\(\Lambda=0\)</span>, obtaining</p>
+<div class="equation">\begin{equation}
+    f(r)=1-\frac{2M}{r}+\frac{aM^2}{2\pi r^3}.
+\label{metric}
+\end{equation}</div>
+<p>The deformation introduces a positive <span class="math inline">\(r^{-3}\)</span> contribution to the lapse function, whose influence decreases rapidly at large distances. Because this correction falls off faster than the Schwarzschild mass term, <span class="math inline">\(M\)</span> remains the ADM mass of the spacetime. The classical Schwarzschild geometry is recovered continuously in the limit <span class="math inline">\(a\rightarrow0\)</span>. Following the notation of the source, <span class="math inline">\(a\)</span> denotes the adjustable deformation parameter, whereas <span class="math inline">\(\kappa\)</span> identifies the underlying noncommutative framework.</p>
+<p>The physical content of the correction can be expressed through the radial mass function defined by <span class="math inline">\(f(r)=1-2m(r)/r\)</span>:</p>
+<div class="equation">\begin{equation}
+m(r)=M-\frac{aM^2}{4\pi r^2}.
+\end{equation}</div>
+<p>Substitution into the Einstein equations with <span class="math inline">\(\Lambda=0\)</span> reconstructs the effective source supporting the geometry,</p>
+<div class="equation">\begin{eqnarray}
+T^{(\kappa)\mu}_\nu
+&amp;=&amp;\operatorname{diag}(-\rho,p_r,p_t,p_t),\\
+\rho(r)&amp;=&amp;\frac{aM^2}{8\pi^2r^5},\\
+p_r(r)&amp;=&amp;-\rho(r),\qquad
+p_t(r)=\frac{3}{2}\rho(r).
+\end{eqnarray}</div>
+<p>Thus, the retained correction corresponds to an effective anisotropic source with positive energy density for <span class="math inline">\(a&gt;0\)</span>. These quantities encode the noncommutative contribution to the geometry of an electrically neutral, nonrotating compact object.</p>
+<p>The horizon radii are determined by the positive roots of <span class="math inline">\(f(r)=0\)</span>, which yields the cubic equation</p>
+<div class="equation">\begin{equation}
+    r^3-2Mr^2+\frac{aM^2}{2\pi}=0.
+\end{equation}</div>
+<p>Introducing the dimensionless variables <span class="math inline">\(x=r/M\)</span> and <span class="math inline">\(\alpha=a/M\)</span>, this condition becomes</p>
+<div class="equation">\begin{equation}
+   x^3-2x^2+\frac{\alpha}{2\pi}=0. 
+\end{equation}</div>
+<p>The limiting configuration is obtained from the simultaneous conditions The extremality conditions are</p>
+<div class="equation">\begin{equation}
+    f(r_{\mathrm{ext}})=0,
+    \qquad
+    f'(r_{\mathrm{ext}})=0.
+\end{equation}</div>
+<p>These conditions yield</p>
+<div class="equation">\begin{equation}
+    r_{\mathrm{ext}}=\frac{4M}{3},
+    \qquad
+    a_{\mathrm{ext}}=\frac{64\pi M}{27}.
+\end{equation}</div>
+<p>Consequently, the formal black-hole domain of the retained effective metric is</p>
+<div class="equation">\begin{equation}
+    0\leq\frac{a}{M}\leq\frac{64\pi}{27}.
+\end{equation}</div>
+<p>For <span class="math inline">\(0&lt;a&lt;a_{\mathrm{ext}}\)</span>, the geometry possesses two positive horizon radii, corresponding to an inner horizon and an outer event horizon. At <span class="math inline">\(a=a_{\mathrm{ext}}\)</span>, these horizons merge into a degenerate horizon at <span class="math inline">\(r=4M/3\)</span>. For <span class="math inline">\(a&gt;a_{\mathrm{ext}}\)</span>, the metric has no positive horizon radius. The case <span class="math inline">\(a=0\)</span> recovers the Schwarzschild event horizon at <span class="math inline">\(r_{\mathrm h}=2M\)</span>; the zero root introduced by multiplying the horizon equation by <span class="math inline">\(r^3\)</span> does not represent a physical horizon. The radial behavior of the metric function <span class="math inline">\(f(r)\)</span> and the resulting horizon structure for representative values of <span class="math inline">\(\alpha\)</span> are illustrated in <span><strong>Figure <a href="#fig-1">1</a></strong></span>.</p>
+<figure id="fig-1" class="single">
+<div class="panels">
+<img src="figures/Particles-p1.png" alt="Figure 1 panel 1" loading="lazy">
+</div>
+<figcaption>Metric function <span class="math inline">\(f(r)\)</span> versus the radial coordinate <span class="math inline">\(r\)</span> for different values of the deformation parameter <span class="math inline">\(\alpha=0,1,2,3,4,6,7\)</span>, with <span class="math inline">\(M=1\)</span> and <span class="math inline">\(\Lambda=0\)</span>. The zeros of <span class="math inline">\(f(r)\)</span> correspond to the black-hole horizon radii. For <span class="math inline">\(\alpha=0\)</span>, the Schwarzschild limit <span class="math inline">\(f(r)=1-2M/r\)</span> is recovered.</figcaption>
+</figure>
+<p>Within the black-hole domain, the outer event horizon can be written explicitly as</p>
+<div class="equation">\begin{equation}
+    r_{\mathrm h}
+=\frac{2M}{3}
+\left[
+1+2\cos\left(
+\frac{1}{3}\arccos\left[1-\frac{27a}{32\pi M}\right]
+\right)
+\right].
+\end{equation}</div>
+<p>At fixed mass, increasing <span class="math inline">\(a\)</span> decreases the outer horizon radius from <span class="math inline">\(2M\)</span> to <span class="math inline">\(4M/3\)</span>. In the weak-deformation regime, <span class="math inline">\(a/M\ll1\)</span>, its expansion is</p>
+<div class="equation">\begin{equation}
+   r_{\mathrm h}
+=2M-\frac{a}{8\pi}
++\mathcal{O}\left(\frac{a^2}{M}\right). 
+\end{equation}</div>
+<p>The displayed effective metric does not provide a regular central core. Its Ricci scalar is</p>
+<div class="equation">\begin{equation}
+   \mathcal{R}=-\frac{aM^2}{\pi r^5}, 
+\end{equation}</div>
+<figure id="fig-2" class="multi">
+<div class="panels">
+<img src="figures/Particles-p2.png" alt="Figure 2 panel 1" loading="lazy">
+<img src="figures/Particles-p3.png" alt="Figure 2 panel 2" loading="lazy">
+</div>
+<figcaption>Specific energy and angular momentum of test particles corresponding to circular orbits around <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild black hole. In this graph, we have fixed values for the parameter <span class="math inline">\(\alpha=0, \alpha=2, \alpha=4\)</span> as shown in this graph, with the comparison of the results obtained in standard Schwarzschild black hole (<span class="math inline">\(a=0\)</span>).</figcaption>
+</figure>
+<p>which diverges as <span class="math inline">\(r\rightarrow0\)</span> for <span class="math inline">\(a&gt;0\)</span>. Since the metric retains the leading deformation correction, the horizon threshold derived above is a property of this truncated geometry. Its interpretation near extremality, as well as any claim of singularity resolution in the underlying theory, requires control of higher-order or nonperturbative corrections [<a href="#ref-2026arXiv260822791R">44</a>]. In this section, we investigate the movement of test particles near a black hole with <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild Spacetime correction. The following Lagrangian describes the behavior of these test particles:</p>
+<div class="equation">\begin{align}
+    \tilde{L}_p=\frac{1}{2}mg_{\mu\nu}\Dot{x}^\mu\dot{x}^\nu
+ \end{align}</div>
+<p>where <span class="math inline">\(m\)</span> represents the particle’s mass, and the dot denotes differentiation with respect to proper time <span class="math inline">\(\tau\)</span>. It is important to highlight that <span class="math inline">\(x^\mu(\tau)\)</span> represents the worldline of the particle, parameterized by the proper time <span class="math inline">\(\tau\)</span> while the particle’s four-velocity is defined as <span class="math inline">\(u^\mu=\frac{dx^\mu}{d\tau}\)</span>. In a spherically symmetric spacetime, there are two Killing vectors associated with time-translation and rotational consistency of spacetime i.e., <span class="math inline">\(\xi^\mu=(1,0,0,0)\)</span> and <span class="math inline">\(\eta^\mu=(0,0,0,1),\)</span> respectively representing the total energy <span class="math inline">\(E\)</span> and angular momentum <span class="math inline">\(\tilde{L}\)</span> of the test particle. It can be formulated by:</p>
+<div class="equation">\begin{eqnarray}
+\mathcal{E}&amp;=&amp;u_\mu\xi^\mu=-f(r)\Dot{t}, \\
+\mathcal{L}&amp;=&amp;u_\mu\eta^\mu=r^2\sin^2\theta\Dot{\phi}.
+\label{energy}
+\end{eqnarray}</div>
+<p>In Eqs. (<span class="math inline">\(\ref{energy}\)</span>) <span class="math inline">\(\mathcal{E}=E/m\)</span> and <span class="math inline">\(\mathcal{L}=\tilde{L}/m\)</span> stand for the specific energy and specific angular momentum, respectively. The equation of motion for the test particle can be obtained by using normalization condition:</p>
+<div class="equation">\begin{align}\label{normal}
+    g_{\mu\nu}u^\mu u^\nu=\delta,
+\end{align}</div>
+<p>where <span class="math inline">\(\delta=0\)</span> and <span class="math inline">\(\delta=\pm1\)</span> lead to geodesics for massless and massive particles, respectively. Here <span class="math inline">\(\delta=+1\)</span> sign corresponds to spacelike while <span class="math inline">\(\delta=-1\)</span> sign is relevant for timelike trajectory. For massive particles, the equation of motion is governed by the timelike geodesics of spacetime, and these equations can be derived by utilizing Eq. (<span class="math inline">\(\ref{normal}\)</span>). Considering Eqs.(<span class="math inline">\(\ref{energy}\)</span>) and (<span class="math inline">\(\ref{normal}\)</span>), one can derive the equation of motion in the following form:</p>
+<div class="equation">\begin{align}
+    \dot{r}^2=\mathcal{E}^2-f(r)(1+\frac{{\mathcal{L}^2}}{r^2\sin{\theta}^2 }). \  \
+\end{align}</div>
+<p>In a static and spherically symmetric spacetime, a particle that begins its motion in the equatorial plane will remain confined to this plane for the entirety of its trajectory. As a result, the motion is restricted to a plane where <span class="math inline">\(\theta=const\)</span> and <span class="math inline">\(\Dot{\theta}=0\)</span>, allowing the radial motion equation to be represented as:</p>
+<div class="equation">\begin{align}
+     \Dot{r}^2=\mathcal{E}^2-V_{eff},
+ \end{align}</div>
+<p>where the effective potential governing the radial motion is given by:</p>
+<div class="equation">\begin{eqnarray}
+    V_{eff}=f(r)\Big(1+\frac{\mathcal{L}^2}{r^2\sin{\theta}^2}\Big).
+\end{eqnarray}</div>
+<p>By imposing the standard conditions for circular motion, <span class="math inline">\(\dot{r}=0\)</span>, and <span class="math inline">\(\ddot r=0\)</span>, we can derive the expressions for the specific angular momentum and specific energy of circular orbits in the equatorial plane (<span class="math inline">\(\theta=\pi/2\)</span>) as:</p>
+<div class="equation">\begin{eqnarray}
+\mathcal{E}
+&amp;=&amp;
+\frac{
+2\pi r^{2}(r-2M)+\alpha M^{2}
+}{
+\sqrt{
+\pi r^{3}\left[4\pi r^{2}(r-3M)+5\alpha M^{2}\right]
+}
+},\\
+
+ \mathcal{L}
+&amp;=&amp;
+\sqrt{
+\frac{
+Mr^{2}\left(4\pi r^{2}-3\alpha M\right)
+}{
+4\pi r^{2}(r-3M)+5\alpha M^{2}
+}
+}.
+\label{eq:L}   
+\end{eqnarray}</div>
+<p><span><strong>Figure <a href="#fig-2">2</a></strong></span> illustrates the effect of the deformation parameter (<span class="math inline">\(\alpha\)</span>) on the specific energy (<span class="math inline">\(\mathcal{E}\)</span>) and normalized specific angular momentum (<span class="math inline">\(\mathcal{L}/M\)</span>) of test particles in circular orbits. Within the displayed radial range, increasing (<span class="math inline">\(\alpha\)</span>) reduces both quantities at a fixed radius and shifts their minima toward smaller radii. Deviations from the Schwarzschild case (<span class="math inline">\((\alpha=0)\)</span>) are more pronounced at smaller radii and diminish with increasing distance, indicating that the deformation primarily affects orbital dynamics closer to the black hole.</p>
+<figure id="fig-3" class="single">
+<div class="panels">
+<img src="figures/Particles-p4.png" alt="Figure 3 panel 1" loading="lazy">
+</div>
+<figcaption>The variation of <span class="math inline">\(r_{\text{isco}}\)</span> and <span class="math inline">\(r_{\text{ph}}\)</span> with respect to the parameter <span class="math inline">\(\alpha \in [0, 7]\)</span>, where <span class="math inline">\(\alpha=0\)</span> corresponds to the standard Schwarzschild values (<span class="math inline">\(r_{\text{isco}}=6M\)</span> and <span class="math inline">\(r_{\text{ph}}=3M\)</span>).</figcaption>
+</figure>
+<h3 id="sec-2-1"> Innermost stable circular orbits</h3>
+<p>According to the definition of the innermost stable circular orbit (ISCO), it corresponds to the marginally stable circular orbit at which the specific energy and angular momentum attain their limiting values. Along the family of circular orbits, this condition can be written as <span class="math inline">\(\frac{d\mathcal{E}}{dr}=0\)</span> or equivalently <span class="math inline">\(\frac{d\mathcal{L}}{dr}=0\)</span>. Since the resulting equations in the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime cannot, in general, be solved in a simple closed analytical form, the ISCO radius was determined numerically. For each value of the deformation parameter <span class="math inline">\(\alpha\)</span>, we numerically solved the circular-orbit and marginal-stability conditions to obtain the corresponding value of <span class="math inline">\(r_{\mathrm{ISCO}}\)</span>.</p>
+<figure id="fig-4" class="multi">
+<div class="panels">
+<img src="figures/Particles-p5.png" alt="Figure 4 panel 1" loading="lazy">
+<img src="figures/Particles-p6.png" alt="Figure 4 panel 2" loading="lazy">
+</div>
+<figcaption>These graphs depict the relationship between Eisco and Lisco with <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime parametrs</figcaption>
+</figure>
+<figure id="fig-5" class="single">
+<div class="panels">
+<img src="figures/Particles-p7.png" alt="Figure 5 panel 1" loading="lazy">
+</div>
+<figcaption>The energy efficiency as a function of deviation parameters</figcaption>
+</figure>
+<p><span><strong>Figure <a href="#fig-3">3</a></strong></span> shows that both the ISCO radius <span class="math inline">\(r_{\mathrm{ISCO}}\)</span> and the photon-sphere radius <span class="math inline">\(r_{\mathrm{ph}}\)</span> decrease monotonically with increasing deformation parameter <span class="math inline">\(\alpha\)</span>. At <span class="math inline">\(\alpha=0\)</span>, the Schwarzschild values <span class="math inline">\(r_{\mathrm{ISCO}}=6M\)</span> and <span class="math inline">\(r_{\mathrm{ph}}=3M\)</span> are recovered. As <span class="math inline">\(\alpha\)</span> increases to <span class="math inline">\(7\)</span>, these radii decrease to approximately <span class="math inline">\(5.3M\)</span> and <span class="math inline">\(2.6M\)</span>, respectively. This trend indicates that the deformation shifts the inner boundary of stable circular orbits and the photon sphere toward smaller radii. In this <span><strong>Figure <a href="#fig-4">4</a></strong></span>, Both the specific energy <span class="math inline">\(\mathcal{E}_{\mathrm{ISCO}}\)</span> and the normalized specific angular momentum <span class="math inline">\(\mathcal{L}_{\mathrm{ISCO}}/M\)</span> decrease monotonically with increasing <span class="math inline">\(\alpha/M\)</span>. Across the plotted ranges, these quantities decrease from their Schwarzschild values of approximately <span class="math inline">\(0.9428\)</span> and <span class="math inline">\(3.464\)</span> to about <span class="math inline">\(0.937\)</span> and <span class="math inline">\(3.32\)</span>, respectively. The reduction in <span class="math inline">\(\mathcal{E}_{\mathrm{ISCO}}\)</span> corresponds to an increase in the specific binding energy, indicating that the deformation produces more tightly bound orbits at the ISCO. The efficiency of energy release processes in the accretion disc is the difference between the rest energy of the test particles and their energy at ISCO <span class="math inline">\(\eta=1-\mathcal{E}_{\text{ISCO}}\)</span>, where <span class="math inline">\(\mathcal{E}_{\text{ISCO}}=\mathcal{E}_{r=r_{\text{ISCO}}}\)</span> describes the ratio of the binding energy of the particles with respect to the black hole particle system [<a href="#ref-SM2023Univ....9..391M">45</a>]. In <span><strong>Figure <a href="#fig-5">5</a></strong></span> shows that the energy efficiency <span class="math inline">\(\eta\)</span> increases monotonically with the normalized deformation parameter <span class="math inline">\(\alpha/M\)</span>, rising from approximately <span class="math inline">\(5.7\%\)</span> in the Schwarzschild limit to <span class="math inline">\(6.3\%\)</span> over the plotted range. According to <span class="math inline">\(\eta=1-\mathcal{E}_{\mathrm{ISCO}}\)</span>, this increase reflects the reduction in the specific energy at the ISCO, indicating that the deformation enhances the efficiency of energy release during accretion.</p>
+<h2 id="sec-3">Fundamental frequencies around <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime</h2>
+<p>In this section, we derive the fundamental frequencies governing the motion of a particle orbiting around a black hole with additional structures such as <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime. Specifically, we analyze the frequencies related to Keplerian orbits, as well as the radial and vertical oscillations of particle’s orbits. These frequencies are essential for investigating models of QPOs.</p>
+<h3 id="sec-3-1">Keplerian frequencies</h3>
+<p>The angular velocity of particles orbiting the black hole, as observed from infinity, is known as the orbital (or Keplerian) frequency: <span class="math inline">\(\Omega_\phi\)</span>, defined as <span class="math inline">\(\Omega_\phi=\frac{d\phi}{dt}\)</span>. By using this definition, we can get following equation for orbital frequency in spherically symmetric spacetime:</p>
+<div class="equation">\begin{align}
+    \Omega_\phi=\sqrt{\frac{-\partial_r g_{tt}}{\partial g_{\phi\phi}}}=\sqrt{\frac{f'(r)}{2r}}.
+\end{align}</div>
+<p>Specifically, if we use metric (<span class="math inline">\(\ref{metric}\)</span>), it takes the following form:</p>
+<div class="equation">\begin{align}
+\Omega_\phi=\sqrt{\frac{1}{r^{3}}-\frac{3\alpha}{4\pi r^{5}}}.
+\end{align}</div>
+<p>Additionally, to convert the frequencies into Hertz (Hz), we use the following equation:</p>
+<div class="equation">\begin{align}
+    \nu_\phi=\frac{c^3}{ 2\pi G M} \sqrt{\frac{1}{r^{3}}-\frac{3\alpha}{4\pi r^{5}}}
+\end{align}</div>
+<h3 id="sec-3-2">Harmonic oscillations</h3>
+<p>We examine a test particle oscillating along the radial, angular, and vertical axes within its stable orbit around a static black hole, centered in the equatorial plane. These oscillations arise from small perturbations around the initial orbital positions, represented as <span class="math inline">\(r_0+ \delta r\)</span> and <span class="math inline">\(\theta_0+\delta\theta\)</span>, where <span class="math inline">\(\theta_0=\pi/2\)</span>. The frequencies of the radial and vertical oscillations, as seen by a distant observer, can be derived from harmonic oscillator equations. The following equations provide these oscillation frequencies, incorporating the modified <span class="math inline">\(V(r, \theta)\)</span> incorporates:</p>
+<div class="equation">\begin{align}
+    \frac{d^2\delta r}{dt^2}+\Omega^2_r\delta r=0,\  \frac{d^2\delta\theta }{dt^2}+\Omega^2_\theta \delta\theta=0,
+\end{align}</div>
+<p>where</p>
+<div class="equation">\begin{align}
+ \Omega_r^2=-\frac{1}{2g_{rr}\Dot{t}^2}\partial_r^2 V(r,\theta)\arrowvert_{\theta=\pi/2},
+\end{align}</div>
+<div class="equation">\begin{align}
+        \Omega_\theta^2=-\frac{1}{2g_{\theta\theta}\Dot{t}^2}\partial_\theta^2 V(r,\theta)\arrowvert_{\theta=\pi/2},
+\end{align}</div>
+<p>These represent the frequencies of the radial and vertical oscillations, respectively. After performing a series of algebraic manipulations and simplifications, we obtain the following expressions for the oscillation frequencies within the spacetime of static black holes:</p>
+<div class="equation">\begin{align}
+    \nu_r&amp;=\frac{c^3}{ 2\pi G M}\!\sqrt{ \frac{8\pi^{2}r^{4}(r-6)+2\pi\alpha r^{2}(3r+20)-15\alpha^{2}}
+    {8\pi^{2}r^{8}}}, \nonumber \\
+    \nu_\theta&amp;=\nu_\phi.
+\end{align}</div>
+<figure id="fig-6" class="multi">
+<div class="panels">
+<img src="figures/Frequencies-p1.png" alt="Figure 6 panel 1" loading="lazy">
+<img src="figures/Frequencies-p2.png" alt="Figure 6 panel 2" loading="lazy">
+</div>
+<figcaption>We can show the Keplerian, vertical, and radial epicyclic frequencies of test particles around a <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild Black Hole for various parameter <span class="math inline">\(\alpha\)</span> as functions of the radial coordinate r/M.The frequencies are measured in Hertz (Hz).</figcaption>
+</figure>
+<p>From <span><strong>Figure <a href="#fig-6">6</a></strong></span> illustrates the radial dependence of the orbital and radial epicyclic frequencies of test particles around a <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild black hole for <span class="math inline">\(\alpha = 0,\,2,\)</span> and <span class="math inline">\(4\)</span>. The orbital frequency decreases monotonically with increasing radius and is further reduced as <span class="math inline">\(\alpha\)</span> increases. The radial epicyclic frequency initially rises, reaches a maximum at approximately <span class="math inline">\(r/M \approx 7.5\)</span>–<span class="math inline">\(8\)</span>, and subsequently declines. Increasing <span class="math inline">\(\alpha\)</span> raises this maximum and shifts its position toward smaller radii. In both panels, the curves approach one another at larger radii, indicating a diminishing influence of the deformation parameter. Thus, within the displayed ranges, the deformation produces opposite shifts in the orbital and radial epicyclic frequencies, with more pronounced differences at smaller radii.</p>
+<figure id="fig-7" class="single">
+<div class="panels">
+<img src="figures/Frequencies-p3.png" alt="Figure 7 panel 1" loading="lazy">
+</div>
+<figcaption>The radial profile of the upper (<span class="math inline">\(\nu_U\)</span>, Red) and lower (<span class="math inline">\(\nu_L\)</span>, black) frequencies is presented for the RP model. Furthermore, <span class="math inline">\(r_{3:2}\)</span> resonance radii are also displayed by solid vertical lines.</figcaption>
+</figure>
+<figure id="fig-8" class="single">
+<div class="panels">
+<img src="figures/Frequencies-p4.png" alt="Figure 8 panel 1" loading="lazy">
+</div>
+<figcaption>Upper-lower frequency diagram for twin peak QPOs for different parameters <span class="math inline">\(\alpha\)</span> in <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild black hole.</figcaption>
+</figure>
+<figure id="fig-9" class="single">
+<div class="panels">
+<img src="figures/Frequencies-p5.png" alt="Figure 9 panel 1" loading="lazy">
+</div>
+<figcaption>The QPO orbits closely align with the ISCOs in the RP model.</figcaption>
+</figure>
+<h2 id="sec-4">Astrophysical applications</h2>
+<p>This section focuses on exploring the potential frequency values of twin-peak quasi-periodic oscillations (QPOs) around a hairy black hole, analyzed within the framework of Schwarzschild geometry modified by the <span class="math inline">\(\kappa\)</span>-deformed black hole.This investigation utilizes QPO models to analyze and characterize the observed frequencies, providing insights into the underlying dynamics of the system</p>
+<h3 id="sec-4-1">QPO models</h3>
+<p>The potential values for the upper and lower frequencies are examined in this subsection using models that describe twin-peak High-Frequency Quasi-Periodic Oscillations (HF QPOs). These models are based on the fundamental frequencies of particles orbiting compact gravitating objects [<a href="#ref-Shaymatov:2023jfa">46</a>–<a href="#ref-Davlataliev:2024yle">50</a>]. We consider the following model:</p>
+<p>Stella and Vietri initially proposed the Relativistic Precession (RP) model to explain kHz twin-peak Quasi-Periodic Oscillations (QPOs) observed in neutron stars within Low-Mass X-ray Binary systems (LMXRBs), with frequencies ranging from 0.2 to 1.25 kHz [<a href="#ref-1998tx19.confE.315S">51</a>]. Later, it was shown that this model is also applicable to Black Hole (BH) candidates in binary systems that include both BHs and neutron stars. Ingram further extended the RP model, seeking to obtain accurate measurements of the mass and spin of central BHs in microquasars by analyzing data from the power density spectrum of the BH accretion disk.</p>
+<p>In the RP model, the upper and lower frequencies are defined by the frequencies of radial, vertical, and orbital oscillations, denoted as <span class="math inline">\(\nu_U=\nu_\phi\)</span> and <span class="math inline">\(\nu_L=\nu_\phi-\nu_r\)</span>, respectively. The observational black-hole masses and twin-peak QPO frequencies of the microquasars selected for analysis are summarized in <span><strong>Table <a href="#tab-1">1</a></strong></span>.</p>
+<div class="table-wrap">
+<table id="tab-1">
+<caption>The mass, orbital frequencies, periastron precession frequencies, and of QPOs from the X-ray Binaries selected for analysis.</caption>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Sources</th>
+<th style="text-align: center;"><span class="math inline">\(M/M_{\odot}\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\nu_{upper}(Hz)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\nu_{lower}(Hz)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">GRO J1655–40</td>
+<td style="text-align: center;">5.4<span class="math inline">\(\pm\)</span>0.3 [<a href="#ref-Motta2014MN">22</a>]</td>
+<td style="text-align: center;">441<span class="math inline">\(\pm\)</span>2 [<a href="#ref-Motta2014MN">22</a>]</td>
+<td style="text-align: center;">298<span class="math inline">\(\pm\)</span>4 [<a href="#ref-Motta2014MN">22</a>]</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">GRS 1915+105</td>
+<td style="text-align: center;">12.4<span class="math inline">\(^{+2.0}_{-1.8}\)</span> [<a href="#ref-2020ApJ...889L..36M">52</a>]</td>
+<td style="text-align: center;">168<span class="math inline">\(\pm\)</span>3 [<a href="#ref-2020ApJ...889L..36M">52</a>]</td>
+<td style="text-align: center;">113<span class="math inline">\(\pm\)</span>5 [<a href="#ref-2020ApJ...889L..36M">52</a>]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">XTE J1550–564</td>
+<td style="text-align: center;">9.1<span class="math inline">\(\pm\)</span>0.61 [<a href="#ref-AAA">53</a>]</td>
+<td style="text-align: center;">276<span class="math inline">\(\pm\)</span>3 [<a href="#ref-AAA">53</a>]</td>
+<td style="text-align: center;">184<span class="math inline">\(\pm\)</span>5 [<a href="#ref-AAA">53</a>]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In this context, the vertical oscillatory frequency <span class="math inline">\(\nu_\theta\)</span> arises from the assumption of vertical axially symmetric oscillations within the accretion disc, which results in disc warping. The model accounts for the influence of non-axisymmetric modes on the oscillatory dynamics of the accretion disc surrounding compact gravitating objects.</p>
+<p>The radial dependence of the upper and lower frequencies of twin QPOs is presented in <span><strong>Figure <a href="#fig-7">7</a></strong></span>, with the red and black lines representing them, respectively. The standard Schwarzschild case (<span class="math inline">\(\alpha = 0\)</span>) is represented by the solid lines, while the dashed lines correspond to the <span class="math inline">\(\kappa\)</span>-deformed spacetime for non-zero values of <span class="math inline">\(\alpha\)</span>. It can be seen from this panel that a decrease in both the upper and lower frequencies is caused by an increase in the deformation parameter <span class="math inline">\(\alpha\)</span>, and the QPO orbit with a frequency ratio of <span class="math inline">\(3:2\)</span> is shifted slightly inward.</p>
+<p>An analysis of the relationships between the upper and lower frequencies of twin QPOs for varying values of the deformation parameter <span class="math inline">\(\alpha\)</span> is conducted in <span><strong>Figure <a href="#fig-8">8</a></strong></span>. The figure presents the frequency-frequency correlation tracks for different <span class="math inline">\(\alpha\)</span> values, comparing them directly to the classical Schwarzschild limit. It is found that an increase in the <span class="math inline">\(\alpha\)</span> parameter shifts the correlation curve, altering the maximum upper and lower frequency values that can be achieved near the ISCO.</p>
+<p>In <span><strong>Figure <a href="#fig-9">9</a></strong></span>, the panel depicts the relationship between the ISCO radius and the <span class="math inline">\(\alpha\)</span> parameter in the RP model for QPOs. It is evident that as the <span class="math inline">\(\kappa\)</span>-deformation parameter <span class="math inline">\(\alpha\)</span> increases, the ISCO radius decreases monotonically. This demonstrates that the non-commutative geometry allows stable circular orbits, and consequently the QPO generation region, to exist closer to the central black hole compared to the classical general relativity limit.</p>
+<h3 id="sec-4-2">Analysis using Markov chain Monte Carlo </h3>
+<p>In this section, four X-ray binary systems are investigated to establish constraints on the parameters of our black hole model using QPO data. The celestial objects under analysis are GRO J1655–40, GRS 1915+105, XTE 1550–564, XTE J1859-226, and H1743-322. The best-fit values obtained from the Markov Chain Monte Carlo (MCMC) analysis of the parameter space will be presented. To constrain the black hole parameters, MCMC analysis was applied using the EMCEE Python library, with the relativistic precession (RP) model employed.</p>
+<p>The posterior can be defined as follows, based on [<a href="#ref-2023JCAP...11..096L">54</a>]:</p>
+<div class="equation">\begin{equation}
+P(\Theta | D, M) = \frac{P(D | \Theta, M) \pi(\Theta | M)}{P(D | M)}, \label{eq:posterior}
+\end{equation}</div>
+<p>where <span class="math inline">\(\pi(\Theta)\)</span> denotes the prior and <span class="math inline">\(P(D | \Theta, M)\)</span> represents the likelihood. The priors are defined as Gaussian distributions within certain boundaries, specifically:</p>
+<div class="equation">\begin{equation}
+\pi(\Theta_i) \sim \exp \left( -\frac{1}{2} \left( \frac{\Theta_i - \Theta_{0,i}}{\sigma_i} \right)^2 \right), \label{eq:prior}
+\end{equation}</div>
+<p>where <span class="math inline">\(\Theta_{\text{low},i} &lt; \Theta_i &lt; \Theta_{\text{high},i}\)</span> for the parameters <span class="math inline">\(\Theta_i = [M, \alpha, r]\)</span>, and <span class="math inline">\(\sigma_i\)</span> represents their corresponding standard deviations. The prior values for the black hole parameters are detailed in <span><strong>Table <a href="#tab-2">2</a></strong></span>.</p>
+<p>Based on the upper and lower frequency data presented in Sec. <a href="#sec-4-1">4.1</a>, our MCMC analysis is designed to incorporate two separate datasets. The core of this analysis is the likelihood function, represented as <span class="math inline">\(L\)</span>, which is defined as:</p>
+<div class="equation">\begin{equation}
+\log L = \log L_{\text{up}} + \log L_{\text{low}}, \label{eq:logL}
+\end{equation}</div>
+<p>where <span class="math inline">\(\log L_{\text{up}}\)</span> denotes the likelihood corresponding to the upper-frequency data, calculated as:</p>
+<div class="equation">\begin{equation}
+\log L_{\text{up}} = -\frac{1}{2} \sum_i \frac{(\nu_{i,\text{up,obs}} - \nu_{i,\text{up,th}})^2}{(\sigma_{i,\text{up,obs}})^2}, \label{eq:logLup}
+\end{equation}</div>
+<p>Conversely, <span class="math inline">\(\log L_{\text{low}}\)</span> denotes the likelihood attributed to the lower-frequency data, expressed as:</p>
+<div class="equation">\begin{equation}
+\log L_{\text{low}} = -\frac{1}{2} \sum_i \frac{(\nu_{i,\text{low,obs}} - \nu_{i,\text{low,th}})^2}{(\sigma_{i,\text{low,obs}})^2}, \label{eq:logLlow}
+\end{equation}</div>
+<p>Here, <span class="math inline">\(i\)</span> runs from 1 to an arbitrary integer, representing the number of measured upper and/or lower frequencies. The observed frequencies are denoted as <span class="math inline">\(\nu_{i,\text{up,obs}}\)</span> and <span class="math inline">\(\nu_{i,\text{low,obs}}\)</span>, corresponding to <span class="math inline">\(\nu_{\text{up}}\)</span> and <span class="math inline">\(\nu_{\text{low}}\)</span>, respectively. Additionally, <span class="math inline">\(\nu_{i,\text{up,th}}\)</span> and <span class="math inline">\(\nu_{i,\text{low,th}}\)</span> correspond to their respective theoretical predictions. Furthermore, <span class="math inline">\(\sigma_{i,\text{up,obs}}\)</span> and <span class="math inline">\(\sigma_{i,\text{low,obs}}\)</span> represent the statistical uncertainties associated with these quantities.</p>
+<p><span><strong>Figure <a href="#fig-10">10</a></strong></span> illustrates the Markov Chain Monte Carlo (MCMC) analysis of black holes in several X-ray binary systems within the framework of the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild model, focusing on the microquasars GRO J1655–40, GRS 1915+105, and XTE J1550–564. The inferred black hole masses range from approximately <span class="math inline">\(4.37\)</span> to <span class="math inline">\(11.62\)</span> times the mass of the Sun, with best-fit values of <span class="math inline">\(4.366\,M_{\odot}\)</span>, <span class="math inline">\(11.618\,M_{\odot}\)</span>, and <span class="math inline">\(7.145\,M_{\odot}\)</span>, respectively. The MCMC analysis constrains the <span class="math inline">\(\kappa\)</span>-deformation parameter <span class="math inline">\(\alpha\)</span> to approximately <span class="math inline">\(2.091\)</span> for GRO J1655–40, <span class="math inline">\(1.588\)</span> for GRS 1915+105, and <span class="math inline">\(2.237\)</span> for XTE J1550–564. Although the central values of <span class="math inline">\(\alpha\)</span> vary among the three sources, their uncertainty intervals partially overlap, suggesting compatibility with a broadly similar deformation scale. The corresponding high-frequency QPO emission radii are tightly localized around <span class="math inline">\(r/M \approx 6.5\)</span>, with best-fit values of <span class="math inline">\(6.517\)</span>, <span class="math inline">\(6.519\)</span>, and <span class="math inline">\(6.448\)</span>, respectively. Such non-commutative spacetime deformation may modify the innermost stable circular orbit and the fundamental epicyclic frequencies, thereby influencing the properties of QPOs generated within the inner accretion flow. These constraints provide valuable insights into the possible role of <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild geometry in shaping the strong-gravity environments surrounding stellar-mass black holes.</p>
+<figure id="fig-10" class="multi">
+<div class="panels">
+<img src="figures/MCMC-p1.png" alt="Figure 10 panel 1" loading="lazy">
+<img src="figures/MCMC-p2.png" alt="Figure 10 panel 2" loading="lazy">
+<img src="figures/MCMC-p3.png" alt="Figure 10 panel 3" loading="lazy">
+</div>
+<figcaption>Constraints on the parameters of <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime with GRO J1655–40, XTE J1550–564 and GRS 1915+105 from current observations of QPOs within the relativistic precession model.</figcaption>
+</figure>
+<div class="table-wrap">
+<table id="tab-2">
+<caption>Gaussian prior parameters used in the MCMC analysis and the resulting best-fit values of the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild black hole parameters from QPOs for the selected X-ray sources</caption>
+<thead>
+<tr class="odd">
+<th rowspan="2" style="text-align: center;">Source</th>
+<th colspan="2" style="text-align: center;"><span class="math inline">\(M/M_{\odot}\)</span></th>
+<th colspan="2" style="text-align: center;"><span class="math inline">\(r/M\)</span></th>
+<th colspan="2" style="text-align: center;"><span class="math inline">\(\alpha\)</span></th>
+</tr><tr class="even">
+<th style="text-align: center;">Prior</th>
+<th style="text-align: center;">Best fit</th>
+<th style="text-align: center;">Prior</th>
+<th style="text-align: center;">Best fit</th>
+<th style="text-align: center;">Prior</th>
+<th style="text-align: center;">Best fit</th>
+</tr>
+</thead>
+<tbody>
+
+
+<tr class="odd">
+<td style="text-align: center;">GRO J1655–40</td>
+<td style="text-align: center;"><span class="math inline">\(5.4 \pm 0.3\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(4.366^{+0.067}_{-0.066}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(6.2 \pm 0.3\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(6.517^{+0.063}_{-0.063}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1.5 \pm 0.5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(2.091^{+0.493}_{-0.494}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">GRS 1915+105</td>
+<td style="text-align: center;"><span class="math inline">\(12.0 \pm 1.8\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(11.618^{+0.578}_{-0.550}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(6.2 \pm 0.3\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(6.519^{+0.118}_{-0.112}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1.5 \pm 0.5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1.588^{+0.493}_{-0.492}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">XTE J1550–564</td>
+<td style="text-align: center;"><span class="math inline">\(9.1 \pm 0.61\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(7.145^{+0.184}_{-0.183}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(6.2 \pm 0.3\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(6.448^{+0.093}_{-0.089}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1.5 \pm 0.5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(2.237^{+0.492}_{-0.493}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="sec-5">Conclusions</h2>
+<p>This work primarily focuses on comparing the gravitational effects on test particles resulting from the Schwarzschild and <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild black holes.</p>
+<ul>
+<li><p>We discussed the radial variations of specific energy and angular momentum within circular orbits, revealing a noticeable trend: both specific energy and angular momentum decrease as the deformation parameter <span class="math inline">\(\alpha\)</span> increases. Importantly, it is worth noticing that the behavior of both quantities reverts to that of the Schwarzschild case when <span class="math inline">\(\alpha=0\)</span>.</p></li>
+<li><p>In addition, we have studied the fundamental frequencies; we can conclude that the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime affects the orbital dynamics by decreasing the Keplerian orbital frequency. Conversely, its effect is positive for the radial epicyclic frequency up to a certain radius, shifting the maximum frequency point toward the central object.</p></li>
+<li><p>A decrease in the upper and lower frequencies in the Relativistic Precession (RP) model is caused by an increase in the <span class="math inline">\(\alpha\)</span> parameter, modifying the characteristic timescales of the inner accretion flow.</p></li>
+<li><p>In the preceding section, the application of MCMC analysis for parameter estimation using QPO data from the centers of microquasars GRO J1655–40, GRS 1915+105, and XTE J1550–564 was discussed. The MCMC code was employed to explore the three-dimensional parameter space (<span class="math inline">\(M, \alpha, r\)</span>) of the <span class="math inline">\(\kappa\)</span>-deformed black hole solution.</p></li>
+</ul>
+<p>The analysis focused on three microquasars as stellar-mass black hole candidates. The MCMC results are presented in <span><strong>Figure <a href="#fig-10">10</a></strong></span>, where the shaded contours indicate the 68%, 90%, and 95% confidence regions of the posterior probability distributions for the complete parameter set <a href="#fig-10">10</a>. The prior ranges adopted for the parameters <span class="math inline">\(M\)</span>, <span class="math inline">\(\alpha\)</span>, and <span class="math inline">\(r/M\)</span> are provided in <span><strong>Table <a href="#tab-2">2</a></strong></span>, while their best-fit values for the selected objects are summarized in <span><strong>Table <a href="#tab-2">2</a></strong></span>. The inferred black hole masses range from approximately <span class="math inline">\(4.37\)</span> to <span class="math inline">\(11.62\)</span> times the mass of the Sun, with best-fit values of <span class="math inline">\(4.366\,M_{\odot}\)</span> for GRO J1655–40, <span class="math inline">\(11.618\,M_{\odot}\)</span> for GRS 1915+105, and <span class="math inline">\(7.145\,M_{\odot}\)</span> for XTE J1550–564.</p>
+<p>Each source is characterized by a specific value of the <span class="math inline">\(\kappa\)</span>-deformation parameter <span class="math inline">\(\alpha\)</span>, which may influence the spacetime geometry and the dynamics of matter in the strong-gravity regime. The MCMC analysis constrains <span class="math inline">\(\alpha\)</span> to approximately <span class="math inline">\(2.091\)</span> for GRO J1655–40, <span class="math inline">\(1.588\)</span> for GRS 1915+105, and <span class="math inline">\(2.237\)</span> for XTE J1550–564. Although these central values differ, their uncertainty intervals partially overlap, indicating compatibility with a broadly similar deformation scale. Furthermore, the inferred emission radii of the high-frequency QPOs are concentrated around <span class="math inline">\(r/M \approx 6.5\)</span>, with best-fit values of <span class="math inline">\(6.517\)</span>, <span class="math inline">\(6.519\)</span>, and <span class="math inline">\(6.448\)</span> for GRO J1655–40, GRS 1915+105, and XTE J1550–564, respectively.</p>
+<p>The close agreement among these radii suggests that the observed high-frequency QPOs may originate from comparable regions of the inner accretion flow, close to the characteristic strong-gravity region of the <span class="math inline">\(\kappa\)</span>-deformed Schwarzschild spacetime. These constraints provide valuable insights into the possible influence of spacetime deformation on matter dynamics and QPO generation near stellar-mass black holes.</p>
+<h2 class="unnumbered" id="acknowledgements">Acknowledgements</h2>
+<p>This research is partly supported by Research Grant F-FA-2021-510 of the Uzbekistan Ministry for Innovative Development.</p>
+<h2 class="unnumbered" id="declaration-of-generative-ai-in-scientific-writing">Declaration of Generative AI in Scientific Writing</h2>
+<p>The authors declare that generative artificial intelligence technology (ChatGPT) was used to a limited extent to assist with language editing and clarity of the manuscript. All scientific content, analysis, and conclusions are the sole responsibility of the authors.</p>
+<h2 class="unnumbered" id="credit-author-statement">CRediT Author Statement</h2>
+<p><span><strong>Husanboy Hoshimov</strong></span>: Investigation, Formal Analysis; Methodology; Visualization, Writing – Original Draft Preparation, Writing – Review &amp; Editing. <span><strong>Abdujalil Gulomov</strong></span>: Conceptualization; Supervision; Project administration; Formal Analysis; Writing -Reviewing and Editing. <span><strong>Farruh Atamurotov</strong></span>: Supervision; validation, Writing – Original Draft Preparation, Writing – Review &amp; Editing . <span><strong>Ahmadjon Abdujabbarov</strong></span>: Supervision; validation, Writing – Original Draft Preparation, Writing – Review &amp; Editing. <span><strong>Karomat T. Mirtadjieva</strong></span>: Investigation, Formal Analysis; Methodology; Visualization, Writing – Original Draft Preparation, Writing – Review &amp; Editing. <span><strong>Junus M. Ganiev</strong></span>: Investigation, Formal Analysis; Methodology; Visualization, Writing – Original Draft Preparation, Writing – Review &amp; Editing.</p>
+<h2 class="unnumbered" id="references">References</h2>
+<ol class="references">
+<li id="ref-Will2014"><span class="ref-num">[1]</span> <span class="ref-text">CM Will. The confrontation between general relativity and experiment. <em>Living Reviews in Relativity</em> 2014; <strong>17</strong>, 4. <a href="https://doi.org/10.12942/lrr-2014-4">doi:10.12942/lrr-2014-4</a>.</span></li>
+<li id="ref-1965PhRvL..14...57P"><span class="ref-num">[2]</span> <span class="ref-text">R Penrose. Gravitational collapse and space-time singularities. <em>Physical Review Letters</em> 1965; <strong>14</strong>, 57-59. <a href="https://doi.org/10.1103/PhysRevLett.14.57">doi:10.1103/PhysRevLett.14.57</a>.</span></li>
+<li id="ref-1970RSPSA.314..529H"><span class="ref-num">[3]</span> <span class="ref-text">SW Hawking and R Penrose. The singularities of gravitational collapse and cosmology. <em>Proceedings of the Royal Society of London Series A</em> 1970; <strong>314</strong>, 529-548. <a href="https://doi.org/10.1098/rspa.1970.0021">doi:10.1098/rspa.1970.0021</a>.</span></li>
+<li id="ref-Berti2015"><span class="ref-num">[4]</span> <span class="ref-text">E Berti, E Barausse, V Cardoso, L Gualtieri, P Pani, U Sperhake, LC Stein, N Wex, K Yagi, T Baker, CP Burgess, FS Coelho, D Doneva, A De Felice, PG Ferreira, PCC Freire, J Healy, C Herdeiro, M Horbatsch, ..., and M Zilhão. Testing general relativity with present and future astrophysical observations. <em>Classical and Quantum Gravity</em> 2015; <strong>32</strong>, 243001. <a href="https://doi.org/10.1088/0264-9381/32/24/243001">doi:10.1088/0264-9381/32/24/243001</a>.</span></li>
+<li id="ref-Bambi:2015kza"><span class="ref-num">[5]</span> <span class="ref-text">C Bambi. Testing black hole candidates with electromagnetic radiation. <em>Reviews of Modern Physics</em> 2017; <strong>89</strong>, 025001. <a href="https://doi.org/10.1103/RevModPhys.89.025001">doi:10.1103/RevModPhys.89.025001</a>.</span></li>
+<li id="ref-1994PhLB..334..348M"><span class="ref-num">[6]</span> <span class="ref-text">S Majid and H Ruegg. Bicrossproduct structure of <span><span class="math inline">\(\kappa\)</span></span>-Poincare group and non-commutative geometry. <em>Physics Letters B</em> 1994; <strong>334</strong>, 348-354. <a href="https://doi.org/10.1016/0370-2693(94)90699-8">doi:10.1016/0370-2693(94)90699-8</a>.</span></li>
+<li id="ref-2002IJMPD..11...35A"><span class="ref-num">[7]</span> <span class="ref-text">G Amelino-Camelia and DV Ahluwalia. Relativity in spacetimes with short-distance structure governed by an observer-independent (Planckian) length scale. <em>International Journal of Modern Physics D</em> 2002; <strong>11</strong>, 35-59. <a href="https://doi.org/10.1142/S0218271802001330">doi:10.1142/S0218271802001330</a>.</span></li>
+<li id="ref-2026PhLB..88040724N"><span class="ref-num">[8]</span> <span class="ref-text">A Naveena Kumara, V Rajagopal and P Wu. Thermodynamics and phase transitions of <span><span class="math inline">\(\kappa\)</span></span>-deformed Schwarzschild-AdS black holes. <em>Physics Letters B</em> 2026; <strong>880</strong>, 140724. <a href="https://doi.org/10.1016/j.physletb.2026.140724">doi:10.1016/j.physletb.2026.140724</a>.</span></li>
+<li id="ref-2013PhRvD..88f4004A"><span class="ref-num">[9]</span> <span class="ref-text">F Atamurotov, A Abdujabbarov and B Ahmedov. Shadow of rotating non-Kerr black hole. <em>Physical Review D</em> 2013; <strong>88</strong>, 064004. <a href="https://doi.org/10.1103/PhysRevD.88.064004">doi:10.1103/PhysRevD.88.064004</a>.</span></li>
+<li id="ref-2015MNRAS.454.2423A"><span class="ref-num">[10]</span> <span class="ref-text">AA Abdujabbarov, L Rezzolla and BJ Ahmedov. A coordinate-independent characterization of a black hole shadow. <em>Monthly Notices of the Royal Astronomical Society</em> 2015; <strong>454</strong>, 2423-2435. <a href="https://doi.org/10.1093/mnras/stv2079">doi:10.1093/mnras/stv2079</a>.</span></li>
+<li id="ref-2018PhRvD..97l4005T"><span class="ref-num">[11]</span> <span class="ref-text">B Turimov, B Ahmedov, A Abdujabbarov and C Bambi. Electromagnetic fields of slowly rotating magnetized compact stars in conformal gravity. <em>Physical Review D</em> 2018; <strong>97</strong>, 124005. <a href="https://doi.org/10.1103/PhysRevD.97.124005">doi:10.1103/PhysRevD.97.124005</a>.</span></li>
+<li id="ref-Novikov1973"><span class="ref-num">[12]</span> <span class="ref-text">ID Novikov and KS Thorne. Astrophysics of Black Holes. In: <em>Black Holes (Les Astres Occlus)</em>. Gordon and Breach. 1973. p. 343–450.</span></li>
+<li id="ref-Page1974"><span class="ref-num">[13]</span> <span class="ref-text">DN Page and KS Thorne. Disk-accretion onto a black hole. Time-averaged structure of accretion Disk. <em>The Astrophysical Journal</em> 1974; <strong>191</strong>, 499. <a href="https://doi.org/10.1086/152990">doi:10.1086/152990</a>.</span></li>
+<li id="ref-Remillard2006"><span class="ref-num">[14]</span> <span class="ref-text">RA Remillard and JE McClintock. X-ray properties of black-hole binaries. <em>Annual Review of Astronomy and Astrophysics</em> 2006; <strong>44</strong>, 49–92. <a href="https://doi.org/10.1146/annurev.astro.44.051905.092532">doi:10.1146/annurev.astro.44.051905.092532</a>.</span></li>
+<li id="ref-Casella2005"><span class="ref-num">[15]</span> <span class="ref-text">P Casella, T Belloni and L Stella. The ABC of low-frequency quasi-periodic oscillations in black hole candidates: analogies with Z sources. <em>The Astrophysical Journal</em> 2005; <strong>629</strong>, 403-407. <a href="https://doi.org/10.1086/431174">doi:10.1086/431174</a>.</span></li>
+<li id="ref-Belloni2012"><span class="ref-num">[16]</span> <span class="ref-text">TM Belloni, A Sanna and M Méndez. High-frequency quasi-periodic oscillations in black hole binaries. <em>Monthly Notices of the Royal Astronomical Society</em> 2012; <strong>426</strong>, 1701-1709. <a href="https://doi.org/10.1111/j.1365-2966.2012.21634.x">doi:10.1111/j.1365-2966.2012.21634.x</a>.</span></li>
+<li id="ref-Ingram2021MNRAS"><span class="ref-num">[17]</span> <span class="ref-text">A Ingram, SE Motta, S Aigrain and A Karastergiou. A self-lensing binary massive black hole interpretation of quasi-periodic eruptions. <em>Monthly Notices of the Royal Astronomical Society</em> 2021; <strong>503</strong>, 1703-1716. <a href="https://doi.org/10.1093/mnras/stab609">doi:10.1093/mnras/stab609</a>.</span></li>
+<li id="ref-HHHHH"><span class="ref-num">[18]</span> <span class="ref-text">JW Dewberry, HN Latter and GI Ogilvie. Quasi-periodic oscillations and the global modes of relativistic, MHD accretion discs. <em>Monthly Notices of the Royal Astronomical Society</em> 2018; <strong>476</strong>, 4085-4103. <a href="https://doi.org/10.1093/mnras/sty385">doi:10.1093/mnras/sty385</a>.</span></li>
+<li id="ref-IntroAbramowiczKluzniak2001"><span class="ref-num">[19]</span> <span class="ref-text">MA Abramowicz and W Kluźniak. A precise determination of black hole spin in GRO J1655-40. <em>Astronomy &amp; Astrophysics</em> 2001; <strong>374</strong>, L19-L20. <a href="https://doi.org/10.1051/0004-6361:20010791">doi:10.1051/0004-6361:20010791</a>.</span></li>
+<li id="ref-Stella1998"><span class="ref-num">[20]</span> <span class="ref-text">L Stella and M Vietri. Lense-Thirring precession and quasi-periodic oscillations in low-mass X-ray binaries. <em>The Astrophysical Journal</em> 1998; <strong>492</strong>, L59-L62. <a href="https://doi.org/10.1086/311075">doi:10.1086/311075</a>.</span></li>
+<li id="ref-1999PhRvL..82...17S"><span class="ref-num">[21]</span> <span class="ref-text">L Stella and M Vietri. kHz quasiperiodic oscillations in low-mass X-ray binaries as probes of general relativity in the strong-field regime. <em>Physical Review Letters</em> 1999; <strong>82</strong>, 17-20. <a href="https://doi.org/10.1103/PhysRevLett.82.17">doi:10.1103/PhysRevLett.82.17</a>.</span></li>
+<li id="ref-Motta2014MN"><span class="ref-num">[22]</span> <span class="ref-text">SE Motta, TM Belloni, L Stella, T Muñoz-Darias and R Fender. Precise mass and spin measurements for a stellar-mass black hole through X-ray timing: the case of GRO J1655-40. <em>Monthly Notices of the Royal Astronomical Society</em> 2014; <strong>437</strong>, 2554-2565. <a href="https://doi.org/10.1093/mnras/stt2068">doi:10.1093/mnras/stt2068</a>.</span></li>
+<li id="ref-Stuchlik2013AA"><span class="ref-num">[23]</span> <span class="ref-text">Z Stuchl<span>ı́</span>k, M Kolo<span>š</span> and A Tursunov. Large-scale magnetic fields enabling fitting of the high-frequency QPOs observed around supermassive black holes. <em>Publications of the Astronomical Society of Japan</em> 2022; <strong>74</strong>, 1220-1233. <a href="https://doi.org/10.1093/pasj/psac066">doi:10.1093/pasj/psac066</a>.</span></li>
+<li id="ref-Ortega-Rodriguez2020MNRAS"><span class="ref-num">[24]</span> <span class="ref-text">M Ortega-Rodr<span>ı́</span>guez, H Sol<span>ı́</span>s-S<span>á</span>nchez, L <span>Á</span>lvarez-Garc<span>ı́</span>a and E Dodero-Rojas. On twin peak quasi-periodic oscillations resulting from the interaction between discoseismic modes and turbulence in accretion discs around black holes. <em>Monthly Notices of the Royal Astronomical Society</em> 2020; <strong>492</strong>, 1755-1760. <a href="https://doi.org/10.1093/mnras/stz3541">doi:10.1093/mnras/stz3541</a>.</span></li>
+<li id="ref-IntroStraubSramkova2009"><span class="ref-num">[25]</span> <span class="ref-text">O Straub and E Šrámková. Epicyclic oscillations of non-slender fluid tori around Kerr black holes. <em>Classical and Quantum Gravity</em> 2009; <strong>26</strong>, 055011. <a href="https://doi.org/10.1088/0264-9381/26/5/055011">doi:10.1088/0264-9381/26/5/055011</a>.</span></li>
+<li id="ref-Glampedakis2019"><span class="ref-num">[26]</span> <span class="ref-text">K Glampedakis and G Pappas, Modification of photon trapping orbits as a diagnostic of non-Kerr spacetimes. <span><em>Physical Review D</em></span> 2019; <span><strong>99</strong></span>, 124041. <a href="https://doi.org/10.1103/PhysRevD.99.124041">doi.org/10.1103/PhysRevD.99.124041</a>.</span></li>
+<li id="ref-Franciolini2022"><span class="ref-num">[27]</span> <span class="ref-text">G Franciolini and A Urbano. Kicks in charged black hole binaries. <em>Physical Review D</em> 2022; <strong>106</strong>, 084017.</span></li>
+<li id="ref-Rayimbaev2021PhRvD"><span class="ref-num">[28]</span> <span class="ref-text">J Rayimbaev, A Abdujabbarov and H Wen-Biao. Regular nonminimal magnetic black hole as a source of quasiperiodic oscillations. <em>Physical Review D</em> 2021; <strong>103</strong>, 104070. <a href="https://doi.org/10.1103/PhysRevD.103.104070">doi:10.1103/PhysRevD.103.104070</a>.</span></li>
+<li id="ref-article"><span class="ref-num">[29]</span> <span class="ref-text">H Hoshimov, F Atamurotov, A Abdujabbarov, C Yuan and C Zhou. Quasi-periodic oscillations and particle dynamics around regular scale-dependent black holes. <em>International Journal of Geometric Methods in Modern Physics</em> 2026. <a href="https://doi.org/10.1142/S0219887826503196">doi:10.1142/S0219887826503196</a>.</span></li>
+<li id="ref-2025APh...16503056H"><span class="ref-num">[30]</span> <span class="ref-text">H Hoshimov, O Yunusov, F Atamurotov, M Jamil and A Abdujabbarov. Particle dynamics and quasi-periodic oscillations in the GUP-modified Schwarzschild spacetime: Constraint using micro-quasars data. <em>Astroparticle Physics</em> 2025; <strong>165</strong>, 103056. <a href="https://doi.org/10.1016/j.astropartphys.2024.103056">doi:10.1016/j.astropartphys.2024.103056</a>.</span></li>
+<li id="ref-2025JHEAp..45..306H"><span class="ref-num">[31]</span> <span class="ref-text">H Hoshimov, A Davlataliev, F Atamurotov, A Abdujabbarov and A <span>Ö</span>vg<span>ü</span>n. Particle dynamics and quasi-periodic oscillations in the Dyonic ModMax: Constraint using quasars data. <em>Journal of High Energy Astrophysics</em> 2025; <strong>45</strong>, 306-315. <a href="https://doi.org/10.1016/j.jheap.2024.12.012">doi:10.1016/j.jheap.2024.12.012</a>.</span></li>
+<li id="ref-Davlataliev:2024smq"><span class="ref-num">[32]</span> <span class="ref-text">A Davlataliev, F Atamurotov, A Abdujabbarov, N Juraeva and V Khamidov. Constraints on Schwarzschild-like black hole from QPOs data. <em>Physics of the Dark Universe</em> 2024; <strong>46</strong>, 101603. <a href="https://doi.org/10.1016/j.dark.2024.101603">doi:10.1016/j.dark.2024.101603</a>.</span></li>
+<li id="ref-2024PhyS...99f5011A"><span class="ref-num">[33]</span> <span class="ref-text">A Ashraf, A Ditta, D Sofuo<span>ğ</span>lu, W Ma, F Javed, F Atamurotov and A Mahmood. Quasi-periodic oscillations and particle motion around charged black hole surrounded by a cloud of strings and quintessence field in Rastall gravity. <em>Physica Scripta</em> 2024; <strong>99</strong>, 065011. <a href="https://doi.org/10.1088/1402-4896/ad3e36">doi:10.1088/1402-4896/ad3e36</a>.</span></li>
+<li id="ref-2024PDU....4601647M"><span class="ref-num">[34]</span> <span class="ref-text">G Mustafa, GDA Yildiz, F Javed, SK Maurya, E G<span>ü</span>dekli and F Atamurotov. Orbital motion, epicyclic oscillations, and collision of particles around conformally coupled charged black hole. <em>Physics of the Dark Universe</em> 2024; <strong>46</strong>, 101647. <a href="https://doi.org/10.1016/j.dark.2024.101647">doi:10.1016/j.dark.2024.101647</a>.</span></li>
+<li id="ref-2024PDU....4601644M"><span class="ref-num">[35]</span> <span class="ref-text">G Mustafa, E Demir, A Davlataliev, H Chaudhary, F Atamurotov and E G<span>ü</span>dekli. Observational signature of QPOs with particle motion around non-commutative Schwarzschild black hole surrounded by perfect fluid dark matter. <em>Physics of the Dark Universe</em> 2024; <strong>46</strong>, 101644. <a href="https://doi.org/10.1016/j.dark.2024.101644">doi:10.1016/j.dark.2024.101644</a>.</span></li>
+<li id="ref-2024JHEAp..44...99C"><span class="ref-num">[36]</span> <span class="ref-text">A Caliskan, G Mustafa, T Naseer, SK Maurya, E G<span>ü</span>dekli, S Murodov and F Atamurotov. Particle dynamics with trajectories and epicyclic oscillations around a piece-wise black hole immersed in dark matter. <em>Journal of High Energy Astrophysics</em> 2024; <strong>44</strong>, 99-115. <a href="https://doi.org/10.1016/j.jheap.2024.09.005">doi:10.1016/j.jheap.2024.09.005</a>.</span></li>
+<li id="ref-2024JHEAp..43..158F"><span class="ref-num">[37]</span> <span class="ref-text">Y Feng, A Ashraf, S Mumtaz, SK Maurya, G Mustafa and F Atamurotov. Orbital motion and epicyclic oscillations around Bardeen black hole surrounded by perfect fluid dark matter. <em>Journal of High Energy Astrophysics</em> 2024; <strong>43</strong>, 158-170. <a href="https://doi.org/10.1016/j.jheap.2024.07.003">doi:10.1016/j.jheap.2024.07.003</a>.</span></li>
+<li id="ref-Errehymy:2026hbj"><span class="ref-num">[38]</span> <span class="ref-text">A Errehymy, Y Khedif, M Daoud, B Turimov, S Usanov, F Turaev and Z Yasakov. Constraints on ultralight bosonic dark matter soliton halos around Schwarzschild black holes from high-frequency quasi-periodic oscillations in X-ray binaries. <em>Physics Letters B</em> 2026; <strong>878</strong>, 140552. <a href="https://doi.org/10.1016/j.physletb.2026.140552">doi:10.1016/j.physletb.2026.140552</a>.</span></li>
+<li id="ref-Shermatov:2025rpj"><span class="ref-num">[39]</span> <span class="ref-text">A Shermatov, J Rayimbaev, BC Lütfüolu, A Abdujabbarov, S Sardor, I Ibragimov, M Vapayev and B Kuyliev. QPOs analyses and circular orbits of charged particles around magnetized black holes in Bertotti–Robinson geometry. <em>The European Physical Journal C</em> 2025; <strong>85</strong>, 1017. <a href="https://doi.org/10.1140/epjc/s10052-025-14742-5">doi:10.1140/epjc/s10052-025-14742-5</a>.</span></li>
+<li id="ref-Murodov:2026hki"><span class="ref-num">[40]</span> <span class="ref-text">S Murodov, I Egamberdiev, O Umarov, J Rayimbaev, E Davletov and I Davletov. Probing quantum corrected Kazakov–Solodukhin black holes through QPOs and thin accretion disks. <em>The European Physical Journal C</em> 2026; <strong>86</strong>, 490. <a href="https://doi.org/10.1140/epjc/s10052-026-15636-w">doi:10.1140/epjc/s10052-026-15636-w</a>.</span></li>
+<li id="ref-Foreman2013"><span class="ref-num">[41]</span> <span class="ref-text">D Foreman-Mackey, DW Hogg, D Lang and J Goodman. emcee: The MCMC Hammer. <em>Publications of the Astronomical Society of the Pacific</em> 2013; <strong>125</strong>, 306-312. <a href="https://doi.org/10.1086/670067">doi:10.1086/670067</a>.</span></li>
+<li id="ref-Sharma2017"><span class="ref-num">[42]</span> <span class="ref-text">S Sharma. Markov Chain Monte Carlo Methods for Bayesian Data Analysis in Astronomy. <em>Annual Review of Astronomy and Astrophysics</em> 2017; <strong>55</strong>, 213-259. <a href="https://doi.org/10.1146/annurev-astro-082214-122339">doi:10.1146/annurev-astro-082214-122339</a>.</span></li>
+<li id="ref-IntroJohannsenPsaltis2011"><span class="ref-num">[43]</span> <span class="ref-text">T Johannsen and D Psaltis. Testing the No-hair Theorem with Observations in the Electromagnetic Spectrum. III. Quasi-periodic Variability. <em>The Astrophysical Journal</em> 2011; <strong>726</strong>, 11. <a href="https://doi.org/10.1088/0004-637X/726/1/11">doi:10.1088/0004-637X/726/1/11</a>.</span></li>
+<li id="ref-2026arXiv260822791R"><span class="ref-num">[44]</span> <span class="ref-text">V Rajagopal and P Wu. Joule Thomson expansion of <span><span class="math inline">\(\kappa\)</span></span>-deformed Schwarzschild-AdS black hole. <em>Physics Letters B</em> 2026; <strong>882</strong>, 141072. <a href="https://doi.org/10.1016/j.physletb.2026.141072">doi:10.1016/j.physletb.2026.141072</a>.</span></li>
+<li id="ref-SM2023Univ....9..391M"><span class="ref-num">[45]</span> <span class="ref-text">S Murodov, J Rayimbaev, B Ahmedov and E Karimbaev. Quasiperiodic Oscillations and Dynamics of Test Particles around Quasi- and Non-Schwarzschild Black Holes. <em>Universe</em> 2023; <strong>9</strong>, 391. <a href="https://doi.org/10.3390/universe9090391">doi:10.3390/universe9090391</a>.</span></li>
+<li id="ref-Shaymatov:2023jfa"><span class="ref-num">[46]</span> <span class="ref-text">S Shaymatov, B Ahmedov, M De Laurentis, M Jamil, Q Wu, A Wang and M Azreg-Aı̈nou. On the Parameters of the Spherically Symmetric Parameterized Rezzolla–Zhidenko Spacetime through Solar System Tests, the Orbit of the S2 Star about Sgr A*, and Quasiperiodic Oscillations. <em>The Astrophysical Journal</em> 2023; <strong>959</strong>, 6. <a href="https://doi.org/10.3847/1538-4357/acfcba">doi:10.3847/1538-4357/acfcba</a>.</span></li>
+<li id="ref-Shaymatov:2022enf"><span class="ref-num">[47]</span> <span class="ref-text">S Shaymatov, M Jamil, K Jusufi and K Bamba. Constraints on the magnetized Ernst black hole spacetime through quasiperiodic oscillations. <em>The European Physical Journal C</em> 2022; <strong>82</strong>, 636. <a href="https://doi.org/10.1140/epjc/s10052-022-10560-1">doi:10.1140/epjc/s10052-022-10560-1</a>.</span></li>
+<li id="ref-Rayimbaev:2022mrk"><span class="ref-num">[48]</span> <span class="ref-text">J Rayimbaev, B Majeed, M Jamil, K Jusufi and A Wang. Quasiperiodic oscillations, quasinormal modes and shadows of Bardeen–Kiselev Black Holes. <em>Physics of the Dark Universe</em> 2022; <strong>35</strong>, 100930. <a href="https://doi.org/10.1016/j.dark.2021.100930">doi:10.1016/j.dark.2021.100930</a>.</span></li>
+<li id="ref-Jusufi:2020odz"><span class="ref-num">[49]</span> <span class="ref-text">K Jusufi, M Azreg-Aı̈nou, M Jamil, S Wei, Q Wu and A Wang. Quasinormal modes, quasiperiodic oscillations, and the shadow of rotating regular black holes in nonminimally coupled Einstein-Yang-Mills theory. <em>Physical Review D</em> 2021; <strong>103</strong>, 024013. <a href="https://doi.org/10.1103/PhysRevD.103.024013">doi:10.1103/PhysRevD.103.024013</a>.</span></li>
+<li id="ref-Davlataliev:2024yle"><span class="ref-num">[50]</span> <span class="ref-text">A Davlataliev, B Narzilloev, I Hussain, A Abdujabbarov and B Ahmedov. Quasi periodic oscillations around Kerr-type black hole in the Starobinsky–Bel–Robinson theory of gravity. <em>Physics of the Dark Universe</em> 2024; <strong>46</strong>, 101569. <a href="https://doi.org/10.1016/j.dark.2024.101569">doi:10.1016/j.dark.2024.101569</a>.</span></li>
+<li id="ref-1998tx19.confE.315S"><span class="ref-num">[51]</span> <span class="ref-text">L Stella and M Vietri. kHz quasi periodic oscillations in low mass X-ray binaries as probes of general relativity in the strong field regime. In: <em>19th Texas Symposium on Relativistic Astrophysics and Cosmology</em>. 1998. p. 315.</span></li>
+<li id="ref-2020ApJ...889L..36M"><span class="ref-num">[52]</span> <span class="ref-text">R Misra, D Rawat, JS Yadav and P Jain. Identification of QPO frequency of GRS 1915+105 as the relativistic dynamic frequency of a truncated accretion disk. <em>The Astrophysical Journal Letters</em> 2020; <strong>889</strong>, L36. <a href="https://doi.org/10.3847/2041-8213/ab6ddc">doi:10.3847/2041-8213/ab6ddc</a>.</span></li>
+<li id="ref-AAA"><span class="ref-num">[53]</span> <span class="ref-text">RA Remillard, MP Muno, JE McClintock and JA Orosz. Evidence for harmonic relationships in the high-frequency quasi-periodic oscillations of XTE J1550–564 and GRO J1655-40. <em>The Astrophysical Journal</em> 2002; <strong>580</strong>, 1030-1042. <a href="https://doi.org/10.1086/343791">doi:10.1086/343791</a>.</span></li>
+<li id="ref-2023JCAP...11..096L"><span class="ref-num">[54]</span> <span class="ref-text">C Liu, H Siew, T Zhu, Q Wu, Yi Sun, Y Zhao and H Xu. Constraints on the rotating self-dual black hole with quasi-periodic oscillations. <em>Journal of Cosmology and Astroparticle Physics</em> 2023; <strong>2023</strong>, 096. <a href="https://doi.org/10.1088/1475-7516/2023/11/096">doi:10.1088/1475-7516/2023/11/096</a>.</span></li>
+</ol>
+
+</div>
+</main>
+<footer class="journal-footer">Trends Sci. 2026; 23(12): 16184</footer>
+</body>
+</html>
